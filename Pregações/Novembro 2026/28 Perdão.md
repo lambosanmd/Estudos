@@ -4,6 +4,7 @@ theme: default
 class: invert
 title: Perdão
 paginate: true
+_paginate: skip
 style: |
     section {
         font-size: 36px;
@@ -540,4 +541,4 @@ style: |
 
 ---
 
-<!-- paginate: false -->
+<!-- _paginate: false -->
